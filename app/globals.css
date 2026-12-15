@@ -1,26 +1,67 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --cobalt: #1421a5;
+  --cobalt-deep: #0c1570;
+  --electric: #0038ff;
+  --electric-hover: #0029cc;
+  --surface: #ffffff;
+  --ice: #f3f5ff;
+  --rule: #c7cbef;
+  --rule-subtle: #e2e5f8;
+  --ink: #0d1359;
+  --ink-muted: #49528a;
+  --console: #0b0f2e;
+  --console-rule: #1e2758;
+  --pass: #0f8a4b;
+  --fail: #d92d20;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-background: var(--surface);
+  --color-foreground: var(--ink);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html,
+body {
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+.canary-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.canary-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.canary-scroll::-webkit-scrollbar-thumb {
+  background: rgba(20, 33, 165, 0.22);
+}
+
+.canary-scroll-dark::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.canary-scroll-dark::-webkit-scrollbar-track {
+  background: transparent;
+}
+.canary-scroll-dark::-webkit-scrollbar-thumb {
+  background: rgba(199, 203, 239, 0.22);
+}
+
+@keyframes cursorBlink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.animate-cursor {
+  animation: cursorBlink 1s steps(1) infinite;
 }
