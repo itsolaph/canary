@@ -20,7 +20,7 @@ export const FIXTURE_CATALOG: FixtureDefinition[] = [
     shortLabel: "Broken: Missing Env Var",
     tagline: "Quickstart omits required APP_PORT environment variable on step 3.",
     badge: "Missing Env Var",
-    sourceUrl: "https://github.com/ebnuw/canary/tree/main/fixtures/missing-env-quickstart",
+    sourceUrl: "https://github.com/itsolaph/canary/tree/main/fixtures/missing-env-quickstart",
     readmeMarkdown: `# Acme Edge API — Getting Started
 
 Get a local Acme Edge server running in under two minutes.
@@ -65,7 +65,7 @@ curl -fsS http://127.0.0.1:3000/health
     shortLabel: "Broken: Outdated Script",
     tagline: "Docs reference legacy `npm run serve`, renamed to `npm run start` in v2.",
     badge: "Outdated CLI",
-    sourceUrl: "https://github.com/ebnuw/canary/tree/main/fixtures/outdated-cli-quickstart",
+    sourceUrl: "https://github.com/itsolaph/canary/tree/main/fixtures/outdated-cli-quickstart",
     readmeMarkdown: `# Pulse Worker v2 — Quickstart
 
 Spin up the local Pulse job runner to test background workflows.
@@ -98,7 +98,7 @@ npm run serve
     shortLabel: "Working: Happy Path",
     tagline: "Every documented install, build, and probe step passes on a clean machine.",
     badge: "Healthy",
-    sourceUrl: "https://github.com/ebnuw/canary/tree/main/fixtures/happy-path-starter",
+    sourceUrl: "https://github.com/itsolaph/canary/tree/main/fixtures/happy-path-starter",
     readmeMarkdown: `# Beacon Health Starter — Quickstart
 
 Verify synthetic health probes locally with zero configuration.
@@ -752,7 +752,7 @@ export const INITIAL_ECOSYSTEM_TILES: EcosystemTile[] = [
   {
     slug: "acme-edge-fixture",
     partnerName: "Fixture: Acme Edge",
-    docsUrl: "https://github.com/ebnuw/canary/tree/main/fixtures/missing-env-quickstart",
+    docsUrl: "https://github.com/itsolaph/canary/tree/main/fixtures/missing-env-quickstart",
     language: "Node.js",
     verdict: "drift",
     verdictTier: "tier3_execute",
@@ -769,7 +769,7 @@ export const INITIAL_ECOSYSTEM_TILES: EcosystemTile[] = [
   {
     slug: "pulse-worker-fixture",
     partnerName: "Fixture: Pulse Worker v2",
-    docsUrl: "https://github.com/ebnuw/canary/tree/main/fixtures/outdated-cli-quickstart",
+    docsUrl: "https://github.com/itsolaph/canary/tree/main/fixtures/outdated-cli-quickstart",
     language: "Node.js",
     verdict: "drift",
     verdictTier: "tier3_execute",
