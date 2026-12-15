@@ -2,9 +2,26 @@
 
 **Your documentation is lying. Catch it in the act.**
 
-Canary puts any getting-started guide in front of a clean isolated machine, follows every documented step in order, streams live terminal output alongside a paragraph-synchronized canary-yellow execution indicator, catches the exact moment a brand-new developer gets stuck, and verifies the proposed documentation fix in a fresh sandbox.
+- **Live Production App (Zero Login Required):** https://canary-lime.vercel.app
+- **Public Repository:** https://github.com/itsolaph/canary
+- **Build Log:** [docs/build-log.md](./docs/build-log.md)
+- **Convex Cloud Production:** `https://wooden-boar-957.convex.cloud`
+
+Canary puts any getting-started guide in front of a clean isolated machine, follows every documented step in order, streams live terminal output alongside a paragraph-synchronized execution indicator, catches the exact moment a brand-new developer gets stuck, and verifies the proposed documentation fix in a fresh sandbox.
 
 Built for **Build Break (Shipmas) Week 1** ([buildbreak.sh](https://buildbreak.sh)).
+
+---
+
+## Verified Production Trace Evidence (Live Cloud Runs)
+
+Every integration runs live in production on [canary-lime.vercel.app](https://canary-lime.vercel.app) with real artifact IDs:
+
+| Production Check | Daytona Cloud Sandbox ID | Mastra Run ID | Sentry Event ID | Outcome |
+|---|---|---|---|---|
+| `missing-env-quickstart` (Live Run) | `d76709c1-d39a-4b85-98c1-137cf7477579` | `c5a6fc8e-2049-40b3-87ee-d6d29f867000` | `af857c2043ed4fd884ea5fb3ba26f5b6` | Caught undocumented `APP_PORT` in `4.12s` |
+| `missing-env-quickstart` (Fresh Fix Verification) | `e51618cc-6c21-49da-b970-d4ef64385bc0` | — | — | `Correction Verified · Pass` (`4.3s`, `exit 0`) |
+| `https://docs.firecrawl.dev/sdks/node` (Firecrawl Live Scan) | `4805234f-a68f-4144-99ef-60f05a99a18c` | — | — | `Verdict · Verified Clean` (`3.8s`, 2 `Needs Credentials`, 8 passed) |
 
 ---
 
